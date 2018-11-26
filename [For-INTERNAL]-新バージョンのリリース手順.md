@@ -29,6 +29,7 @@ orbs:
 ローカルで以下のコマンドを実行すること：
 
 ```sh
-# minor アップデート
-circleci orb publish ./src/orb.yml h-matsuo/github-release minor
+# minor アップデート:
+#   minor 番号が 1 つインクリメントされてリリースされる
+circleci orb publish increment ./src/orb.yml h-matsuo/github-release minor
 ```
