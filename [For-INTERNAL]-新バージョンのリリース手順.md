@@ -18,9 +18,10 @@ orbs:
 ### patch アップデート
 
 `master` ブランチに push することで， CircleCI による自動リリースが可能。   
-自動的に patch 番号が 1 つインクリメントされてリリースされる。 
+自動的に patch 番号が 1 つインクリメントされてリリースされる。  
+同時に，tag も追加されて本リポジトリに push される。
 
-**注**：誤爆を防ぐため，管理者による approval が必要なように設定している。[Workflows ページ](https://circleci.com/gh/h-matsuo/workflows/circleci-github-release) より approve すること。
+**注**：誤爆を防ぐため，管理者による approval が必要なように設定している。[Workflows ページ](https://circleci.com/gh/h-matsuo/workflows/circleci-orb-github-release) より approve すること。
 
 
 ### major / minor アップデート
@@ -33,3 +34,5 @@ orbs:
 #   minor 番号が 1 つインクリメントされてリリースされる
 circleci orb publish increment ./src/orb.yml h-matsuo/github-release minor
 ```
+
+**注**：手動で tag を追加して push するのも忘れないこと。
